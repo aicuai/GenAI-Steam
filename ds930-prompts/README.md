@@ -4,7 +4,7 @@
 「2.2. 工程別 AI 活用とプロンプト例」を、ひとつの `SKILL.md` にまとめました。
 
 - 短縮 URL: https://j.aicu.ai/DS930
-- 解説動画（AiCuty のミナとナオ）: YouTube の AICU チャンネル（@aicuai）
+- 解説動画（AiCuty のミナとナオ）: https://www.youtube.com/watch?v=1nufVxiPxBs
 
 ## 入れ方
 
